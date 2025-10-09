@@ -2,6 +2,8 @@
  * Platform: LeetCode
  * Problem: Two Sum (#1)
  * Difficulty: Easy
+ * Category: Arrays
+ * Language: JavaScript
  * 
  * Problem Statement:
  * Given an array 'nums' and a target, return the indices of the two numbers

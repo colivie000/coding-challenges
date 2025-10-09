@@ -2,6 +2,8 @@
  * Platform: LeetCode
  * Problem: Best Time to Buy and Sell Stock (#121)
  * Difficulty: Easy
+ * Category: Arrays
+ * Language: JavaScript
  * 
  * Problem Statement:
  * You are given an array 'prices' where prices[i] is the stock price on the i-th day.

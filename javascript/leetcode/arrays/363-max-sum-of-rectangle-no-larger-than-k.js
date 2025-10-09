@@ -2,6 +2,8 @@
  * Platform: LeetCode
  * Problem: Max Sum of Rectangle No Larger Than K (#363)
  * Difficulty: Hard
+ * Category: Arrays
+ * Language: JavaScript
  * 
  * Problem Statement:
  * Given an m x n matrix 'matrix' and an integer k, return the maximum sum of a rectangle

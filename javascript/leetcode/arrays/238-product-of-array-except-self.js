@@ -2,6 +2,8 @@
  * Platform: LeetCode
  * Problem: Product of Array Except Self (#238)
  * Difficulty: Medium
+ * Category: Arrays
+ * Language: JavaScript
  * 
  * Problem Statement:
  * Given an integer array 'nums', return an array 'result' such that

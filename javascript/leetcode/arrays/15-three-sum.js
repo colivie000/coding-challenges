@@ -2,6 +2,8 @@
  * Platform: LeetCode
  * Problem: 3Sum (#15)
  * Difficulty: Medium
+ * Category: Arrays
+ * Language: JavaScript
  * 
  * Problem Statement:
  * Given an integer array 'nums', return all unique triplets [nums[i], nums[j], nums[k]] 

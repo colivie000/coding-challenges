@@ -2,6 +2,8 @@
  * Platform: LeetCode
  * Problem: Trapping Rain Water (#42)
  * Difficulty: Hard
+ * Category: Arrays
+ * Language: JavaScript
  * 
  * Problem Statement:
  * Given n non-negative integers representing an elevation map where the width of each bar is 1, 
